@@ -2,7 +2,7 @@
 
 ### Exporting Settings
 
-To export your current game settings, press the ```*``` key while ingame. A 'settings.json' file should've downloaded.
+To export your current game settings, press the ```*``` key while ingame. A 'settings.json' file will be downloaded.
 
 ### Importing Settings
 
