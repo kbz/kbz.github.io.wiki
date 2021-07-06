@@ -72,7 +72,7 @@ Sample custom binds:
 ...
 ```
 
-## Modyfing controller binds
+## Modyfing Controller binds
 
 To modify the controller binds, update the values in the `keybinds.controller` section of the `settings.json` file.
 
@@ -96,3 +96,36 @@ The Value you're looking for is the button number, so when assigning your contro
 ...
 ```
 
+
+### Modifying Game Settings
+
+You can also modify the following handling options: DAS, ARR and SDR
+
+### DAS
+
+Delayed Auto-Shift: DAS refers to the delay(in number of frames at 60 FPS) before the Auto-Shifting occurs.
+
+### ARR
+
+Auto Repeat Rate: refers to the rate at which shifting automatically occurs.
+If the value is -1, the piece will move against the wall immediately after shifting is triggered.
+A change in direction will cause this to be reset.
+
+### SDR
+
+Soft-Drop Rate: refers to the rate at which the piece moves down one row.
+If the SDR value is set to 0, the piece will move down every frame; if the value is set to -1 it will move instantly to the bottom.
+
+Sample handling settings:
+
+```
+...
+  "handling": {
+    "SDR_VALUE": -1,
+    "ARR_VALUE": -1,
+    "DAS_VALUE": 6
+  }
+...
+```
+
+With these values, pieces will instantly hit the wall after DAS triggers, and will hit the bottom instantly after pressing down.
