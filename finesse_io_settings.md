@@ -56,6 +56,22 @@ When Copy-Pasting the values, make sure to include the apostrophes.
 | Escape | "escape" |
 | Backspace | "backspace" |
 
+Sample custom binds:
+
+```
+...
+    "keyboard": {
+      "KEY_DROP": "arrowup",
+      "KEY_DOWN": "arrowdown",
+      "KEY_LEFT": "arrowleft",
+      "KEY_RIGHT": "arrowright",
+      "KEY_CLOCK": "g",
+      "KEY_COUNTERCLOCK": "f",
+      "KEY_HOLD": " "
+    }
+...
+```
+
 ## Modyfing controller binds
 
 To modify the controller binds, update the values in the `keybinds.controller` section of the `settings.json` file.
