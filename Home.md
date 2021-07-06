@@ -2,4 +2,4 @@ Welcome to the kbz.github.io wiki!
 
 # Project Pages
 
-* [finesse.io](finesse_io)
+* [finesse.io](Finesse.io Wiki)
