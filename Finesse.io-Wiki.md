@@ -25,12 +25,12 @@ A. There's 9 different game modes, and one demo-mode
 
 ### Q. Can I change my controls/keybinds?
 
-A. Yes. Check [this page](finesse_io_settings) for more information on modifying settings and bindings.
+A. Yes. Check [this page](Finesse.io-Settings-Page) for more information on modifying settings and bindings.
 
 ### Q. Can I use a controller?
 
-A. Yes. While controllers are supported (I checked this using my PS4 controller) the bindings may need some adjustment. If that's the case, please check [this page](finesse_io_settings) for more information on modifying settings and bindings.
+A. Yes. While controllers are supported (I checked this using my PS4 controller) the bindings may need some adjustment. If that's the case, please check [this page](Finesse.io-Settings-Page) for more information on modifying settings and bindings.
 
 ### Q. The game resets everytime I reload the page, is there a way to export/import my settings?
 
-A. Yes. For more details, check [this page](finesse_io_settings) for more information.
+A. Yes. For more details, check [this page](Finesse.io-Settings-Page) for more information.
