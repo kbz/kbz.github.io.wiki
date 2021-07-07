@@ -20,7 +20,7 @@ A. There's 9 different game modes, and one demo-mode
 | 5: O mode | The only available piece is the O|
 | 6: L mode | The only available piece is the L|
 | 7: J mode | The only available piece is the J|
-| 8: Free Play mode | Play the classic stacker, with 0G (the pieces don't fall) |
+| 8: Free Stacking mode | Play the classic stacker, with 0G (the pieces don't fall) |
 | 9: Demo Mode | You don't get to play, but you get to watch the PC play perfectly |
 
 ### Q. Can I change my controls/keybinds?
