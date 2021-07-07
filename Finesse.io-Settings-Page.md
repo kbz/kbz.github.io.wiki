@@ -18,9 +18,9 @@ To import your settings, drag and drop the settings.json file over to the finess
       "KEY_DOWN": "arrowdown",
       "KEY_LEFT": "arrowleft",
       "KEY_RIGHT": "arrowright",
-      "KEY_CLOCK": "x",
-      "KEY_COUNTERCLOCK": "z",
-      "KEY_HOLD": "c"
+      "KEY_CLOCK": "keyx",
+      "KEY_COUNTERCLOCK": "keyz",
+      "KEY_HOLD": "keyc"
     },
     "controller": {
       "KEY_DROP": 12,
@@ -44,17 +44,7 @@ To import your settings, drag and drop the settings.json file over to the finess
 
 To modify the keyboard binds, update the values in the `keybinds.keyboard` section of the `settings.json` file.
 
-Special keys may need a special name, check the table below in case you need to bind any of those keys.
-When Copy-Pasting the values, make sure to include the apostrophes.
-
-| Key | setting value |
-| --- | --- |
-| Left/Right Control | "control" |
-| Left/Right Shift | "shift" |
-| Space | " " |
-| Enter | "enter" |
-| Escape | "escape" |
-| Backspace | "backspace" |
+To check what is the key code for your specific key, open the game window and press 'F1' this will enable inputs to be shown on screen.
 
 Sample custom binds:
 
@@ -65,9 +55,9 @@ Sample custom binds:
       "KEY_DOWN": "arrowdown",
       "KEY_LEFT": "arrowleft",
       "KEY_RIGHT": "arrowright",
-      "KEY_CLOCK": "g",
-      "KEY_COUNTERCLOCK": "f",
-      "KEY_HOLD": " "
+      "KEY_CLOCK": "keyg",
+      "KEY_COUNTERCLOCK": "keyf",
+      "KEY_HOLD": "space"
     }
 ...
 ```
@@ -78,9 +68,8 @@ To modify the controller binds, update the values in the `keybinds.controller` s
 
 While most controllers use the same layout, it's possible that the same configuration will not work if you use a different controller. In which case you may need to check for the button-code of the button you pressed.
 
-For this you can visit a website like [this one](https://gamepad-tester.com/) connect your gamepad and press the button you need. Then assign it to the `settings.json`.
-
-The Value you're looking for is the button number, so when assigning your controller bindings it should look like this:
+In order to check the value you should assign to a specific binding, open the game window then press 'F1', this will enable inputs to be shown on screen. 
+Now press the button you want to bind, and write the value in the settings.json file. Your controller bindings it should look like this (depending on your controller, these values may be different):
 
 ```
 ...
