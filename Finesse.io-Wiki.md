@@ -37,4 +37,5 @@ A. Yes. For more details, check [this page](Finesse.io-Settings-Page) for more i
 
 ### Q. Where are you getting the finesse information from?
 
-A. All the finesse moves are based on the [0G 60Hz SRS Finesse](https://harddrop.com/wiki/0G_60_Hz_SRS_Movement_Finesse) listed on the Harddrop wiki.
+A. All the finesse moves are based on the [0G 60Hz SRS Finesse](https://harddrop.com/wiki/0G_60_Hz_SRS_Movement_Finesse) listed on the Harddrop wiki,
+in addition to the [four.lol Mid-game Finesse Guide](https://four.lol/mid-game/finesse).
