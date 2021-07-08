@@ -55,6 +55,7 @@ There are a couple of keys which cannot be bound because they're used for toggli
 | - | numpadsubtract | Toggle showing the ghost piece |
 | + | numpadadd | Toggle "master" mode |
 | F1 | f1 | Toggle input display |
+| F2 | f2 | Toggle "Retry on Finesse Fault" |
 | F5 | f5 | Refresh page |
 | F12 | f12 | Open the developer console |
 
