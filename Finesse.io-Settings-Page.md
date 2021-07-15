@@ -2,7 +2,7 @@
 
 ### Exporting Settings
 
-To export your current game settings, press the ```*``` key while ingame. A 'settings.json' file will be downloaded.
+To export your current game settings, click the cog icon in the top-left corner of the game screen. Click export, a 'settings.json' file will be downloaded.
 
 ### Importing Settings
 
@@ -20,7 +20,9 @@ To import your settings, drag and drop the settings.json file over to the finess
       "KEY_RIGHT": "arrowright",
       "KEY_CLOCK": "keyx",
       "KEY_COUNTERCLOCK": "keyz",
-      "KEY_HOLD": "keyc"
+      "KEY_HOLD": "keyc",
+      "KEY_RESET": "escape",
+      "KEY_MODE": "tab"
     },
     "controller": {
       "KEY_DROP": 12,
@@ -29,20 +31,29 @@ To import your settings, drag and drop the settings.json file over to the finess
       "KEY_RIGHT": 15,
       "KEY_CLOCK": 1,
       "KEY_COUNTERCLOCK": 0,
-      "KEY_HOLD": 5
+      "KEY_HOLD": 5,
+      "KEY_RESET": 8,
+      "KEY_MODE": 9
     }
   },
   "handling": {
     "SDR_VALUE": 1,
     "ARR_VALUE": 1,
     "DAS_VALUE": 12
+  },
+  "other": {
+    "retryOnFault": false,
+    "showGhost": true,
+    "masterMode": false
   }
 }
 ```
 
 ## Modifying Keyboard binds
 
-To modify the keyboard binds, update the values in the `keybinds.keyboard` section of the `settings.json` file.
+To modify the keyboard binds click the value of the key you want to set, then follow the onscreen prompts.
+
+You can also set the values by manually editting the settings.json file.
 
 To check what is the key code for your specific key, open the game window and press 'F1' this will enable inputs to be shown on screen.
 
@@ -54,7 +65,6 @@ There are a couple of keys which cannot be bound because they're used for toggli
 | * | numpadmultiply | Export Settings |
 | - | numpadsubtract | Toggle showing the ghost piece |
 | + | numpadadd | Toggle "master" mode |
-| F1 | f1 | Toggle input display |
 | F2 | f2 | Toggle "Retry on Finesse Fault" |
 | F5 | f5 | Refresh page |
 | F12 | f12 | Open the developer console |
@@ -70,7 +80,9 @@ Sample custom binds:
       "KEY_RIGHT": "arrowright",
       "KEY_CLOCK": "keyg",
       "KEY_COUNTERCLOCK": "keyf",
-      "KEY_HOLD": "space"
+      "KEY_HOLD": "space",
+      "KEY_RESET": "keye",
+      "KEY_MODE": "tab"
     }
 ...
 ```
@@ -93,7 +105,9 @@ Now press the button you want to bind, and write the value in the settings.json 
       "KEY_RIGHT": 14,
       "KEY_CLOCK": 1,
       "KEY_COUNTERCLOCK": 0,
-      "KEY_HOLD": 4
+      "KEY_HOLD": 4,
+      "KEY_RESET": 8,
+      "KEY_MODE": 9
     }
 ...
 ```
@@ -101,7 +115,7 @@ Now press the button you want to bind, and write the value in the settings.json 
 
 ### Modifying Game Settings
 
-You can also modify the following handling options: DAS, ARR and SDR
+You can also modify the following handling options: DAS, ARR and SDR. To do so, click the ```+``` or ```-``` signs next to the setting you want to modify
 
 ### DAS
 
@@ -131,3 +145,30 @@ Sample handling settings:
 ```
 
 With these values, pieces will instantly hit the wall after DAS triggers, and will hit the bottom instantly after pressing down.
+
+## Extra settings
+
+You can also modify retry on finesse fault, show/hide ghost and toggle master mode (invisible board) in the settings.
+
+### Retry on finesse fault
+
+As the name implies, if you make a finesse fault, the game will make you retry placing it until no finesse fault is made.
+
+### Show Ghost
+
+Disables the showing the ghost piece.
+
+### Master Mode
+
+This setting affects only mode 8 (Free Stacking) by making placed pieces invisible.
+
+Sample "other" settings
+```
+...
+  "other": {
+    "retryOnFault": true,
+    "showGhost": false,
+    "masterMode": true
+  }
+...
+```
