@@ -25,7 +25,7 @@ A. There's 9 different game modes, and one demo-mode
 
 ### Q. Can I change my controls/keybinds?
 
-A. Yes. Check [this page](Finesse.io-Settings-Page) for more information on modifying settings and bindings.
+A. Yes. Click the cog item in the top-left corner of the game screen, It'll take you to the settings window, where you can re-bind your controls.
 
 ### Q. Can I use a controller?
 
@@ -33,7 +33,7 @@ A. Yes. While controllers are supported (I checked this using my PS4 controller)
 
 ### Q. The game resets everytime I reload the page, is there a way to export/import my settings?
 
-A. Yes. For more details, check [this page](Finesse.io-Settings-Page) for more information.
+A. Yes. To export your settings, go to the settings window by clicking the cog in the top-left corner of the game screen. Update your settings and hit the Export button, this will download a json file containing your game settings. To import the settings, just drag and drop the settings file into the game screen, the settings will be applied immediately.
 
 ### Q. Where are you getting the finesse information from?
 
