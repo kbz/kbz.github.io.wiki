@@ -31,9 +31,10 @@ A. Yes. Click the cog item in the top-left corner of the game screen, It'll take
 
 A. Yes. While controllers are supported (I checked this using my PS4 controller) the bindings may need some adjustment. If that's the case, please check [this page](Finesse.io-Settings-Page) for more information on modifying settings and bindings.
 
-### Q. The game resets everytime I reload the page, is there a way to export/import my settings?
+### Q. ~~The game resets everytime I reload the page, is there a way to export/import my settings?~~
 
-A. Yes. To export your settings, go to the settings window by clicking the cog in the top-left corner of the game screen. Update your settings and hit the Export button, this will download a json file containing your game settings. To import the settings, just drag and drop the settings file into the game screen, the settings will be applied immediately.
+A. ~~Yes. To export your settings, go to the settings window by clicking the cog in the top-left corner of the game screen. Update your settings and hit the Export button, this will download a json file containing your game settings. To import the settings, just drag and drop the settings file into the game screen, the settings will be applied immediately.~~
+This should no longer happen, however if you plan on playing on a different browser or on a different device, you'll need to update your settings on that device. Settings are stored locally.
 
 ### Q. Where are you getting the finesse information from?
 
