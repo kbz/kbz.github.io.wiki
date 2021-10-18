@@ -20,7 +20,8 @@ To import your settings, drag and drop the settings.json file over to the finess
       "KEY_RIGHT": "arrowright",
       "KEY_CLOCK": "keyx",
       "KEY_COUNTERCLOCK": "keyz",
-      "KEY_HOLD": "keyc",
+      "KEY_180": "keyc",
+      "KEY_HOLD": "space",
       "KEY_RESET": "escape",
       "KEY_MODE": "tab"
     },
@@ -31,6 +32,7 @@ To import your settings, drag and drop the settings.json file over to the finess
       "KEY_RIGHT": 15,
       "KEY_CLOCK": 1,
       "KEY_COUNTERCLOCK": 0,
+      "KEY_180": 2,
       "KEY_HOLD": 5,
       "KEY_RESET": 8,
       "KEY_MODE": 9
@@ -61,7 +63,7 @@ There are a couple of keys which cannot be bound because they're used for toggli
 
 | Key | Code | Use |
 |---|---|---|
-| / | numpaddivide | Cycle between Game Modes |
+| tab | tab| Cycle between Game Modes |
 | * | numpadmultiply | Export Settings |
 | - | numpadsubtract | Toggle showing the ghost piece |
 | + | numpadadd | Toggle "master" mode |
@@ -80,6 +82,7 @@ Sample custom binds:
       "KEY_RIGHT": "arrowright",
       "KEY_CLOCK": "keyg",
       "KEY_COUNTERCLOCK": "keyf",
+      "KEY_180": "keyd",
       "KEY_HOLD": "space",
       "KEY_RESET": "keye",
       "KEY_MODE": "tab"
@@ -105,6 +108,7 @@ Now press the button you want to bind, and write the value in the settings.json 
       "KEY_RIGHT": 14,
       "KEY_CLOCK": 1,
       "KEY_COUNTERCLOCK": 0,
+      "KEY_180": 2,
       "KEY_HOLD": 4,
       "KEY_RESET": 8,
       "KEY_MODE": 9
